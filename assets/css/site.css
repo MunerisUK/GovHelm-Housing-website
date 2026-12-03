@@ -608,6 +608,15 @@ figcaption { font-size: .85rem; color: var(--ink-3); margin-top: 12px; text-alig
 .shot figcaption { padding: 14px 2px 0; }
 .shot figcaption strong { display: block; font-size: .98rem; font-weight: var(--w-med); color: var(--ink); }
 .shot figcaption span { display: block; font-size: .89rem; color: var(--ink-2); margin-top: 4px; }
+/* Arriving from a module tile: clear the sticky header, and make it obvious
+   which of the seventeen you were sent to. */
+.shot { scroll-margin-top: 90px; }
+.shot:target a { border-color: var(--brand-fill); box-shadow: 0 0 0 3px var(--brand-soft), var(--shadow); }
+.shot:target figcaption strong { color: var(--brand); }
+.chapters li { cursor: default; }
+.chapters li[data-t] { cursor: pointer; }
+.chapters li[data-t]:hover { background: var(--brand-soft); }
+.chapters li[data-t]:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 @media (max-width: 860px) {
   .chapters, .shots { grid-template-columns: 1fr; }
 }
