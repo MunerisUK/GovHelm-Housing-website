@@ -28,21 +28,21 @@ to this branch and the root directory).
 index.html              Home
 about.html              About the project
 features.html           What the platform does
-modules.html            The twelve modules
-architecture.html       Layers, data model, technology choices
-integrations.html       APIs, events, batch, migration
-security.html           Controls, UK GDPR, threat model
-accessibility.html      WCAG 2.2 AA commitment and testing
-roadmap.html            Release plan and versioning policy
-docs.html               Documentation index
-api.html                REST API reference
-deployment.html         Topologies, sizing, operations
+modules.html            The 26 modules and their status
+architecture.html       Two systems, the runtime, today against the target
+integrations.html       Event envelope, boundary catalogue, Bridge migration
+security.html           What is enforced today, specified, and missing
+accessibility.html      Where the product stands against WCAG 2.1 AA
+roadmap.html            Module status from the platform, and versioning
+docs.html               Map of the platform repository documentation
+api.html                The REST API the reference runtime serves
+deployment.html         Running it: one image, and the distance to production
 tour.html               Product tour: click-through video and 17 screenshots
 comparison.html         How GovHelm Housing compares, with maturity markers
-case-studies.html       Illustrative deployment scenarios
+case-studies.html       Worked example: one damp and mould case end to end
 faq.html                Licensing, cost, technical fit, risk
-news.html               Releases and product updates
-contact.html            Pricing, demonstrations, support, security
+news.html               What has actually changed, from repository history
+contact.html            Pricing, repository access, security
 
 assets/css/site.css     The whole stylesheet, sectioned and commented
 assets/js/site.js       Theme toggle, nav dropdowns, mobile menu
@@ -117,7 +117,7 @@ brand pack arrived. They need confirming against what you actually register.
 The site was built to the standard it describes, so a few properties are worth
 keeping intact when editing:
 
-- **Accessibility.** All text meets WCAG 2.2 AA contrast in both themes; every
+- **Accessibility.** All text meets WCAG AA contrast in both themes; every
   link and button has an accessible name; the first tab stop is a skip link;
   the nav dropdowns are click-operated with `aria-expanded` and Escape support.
 - **Works without JavaScript.** The script only adds the theme toggle and the
@@ -177,14 +177,17 @@ this is published:
   in — sales, evaluation, support, security, accessibility — but carries a note
   where the addresses and phone numbers belong.
 
-The deployment scenarios on `case-studies.html` are explicitly labelled as
-illustrative composites, not accounts of named organisations; replace them with
-real case studies as providers go live.
+Every claim about the platform is sourced from the platform repository
+(`architecture/README.md`, `architecture/data/status.json`,
+`architecture/COMPETITIVE-INTELLIGENCE.md`, `runtime/README.md`, the ADRs and
+the worked examples). When the platform changes, re-check the site against it;
+where they disagree, the repository is right. `case-studies.html` is the
+repository's damp and mould worked example, not a customer case study.
 
 Commercial claims made on the site that need signing off: the annual
-subscription model, statutory changes delivered under the licence, source code
-review under NDA, source code escrow, non-production environments not being
-separately licensed, and the 60-day evaluation.
+subscription model, statutory changes delivered under the licence, and
+non-production environments not being separately licensed. Escrow, NDA code
+review and the 60-day evaluation have been removed from the site.
 
 `comparison.html` compares GovHelm Housing against four **archetypes** of housing system,
 not four named vendors. No competitive analysis was supplied when the page was
