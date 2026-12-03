@@ -1,7 +1,7 @@
 # GovHelm Housing Website
 
 The public website for **GovHelm Housing**, the housing management platform from Muneris:
-a 17-page static site covering the platform, its documentation, and the
+an 18-page static site covering the platform, its documentation, and the
 commercial model behind it.
 
 GovHelm Housing is commercial software under a low-cost licence. The site says
@@ -37,6 +37,7 @@ roadmap.html            Release plan and versioning policy
 docs.html               Documentation index
 api.html                REST API reference
 deployment.html         Topologies, sizing, operations
+tour.html               Product tour: click-through video and 17 screenshots
 comparison.html         How GovHelm Housing compares, with maturity markers
 case-studies.html       Illustrative deployment scenarios
 faq.html                Licensing, cost, technical fit, risk
@@ -125,6 +126,27 @@ keeping intact when editing:
   containers rather than stretching the page.
 - **Theme-aware.** Pages follow the operating system theme by default and
   remember an explicit choice in `localStorage`.
+
+## Where the content comes from
+
+Feature content is taken from the platform repository, `MunerisUK/GovHelm-Housing`,
+not from marketing drafts. When the platform changes, this site is downstream of it:
+
+- **Module list** (`modules.html`) — the 26 manifests under `govhelm/modules/`.
+- **Capability status** (`comparison.html`) — what is in the running build, verified by
+  running it, rather than taken from a roadmap.
+- **Screenshots and video** (`assets/shots/`, `assets/video/`) — captured from the real
+  runtime with its seeded demonstration data, at `python3 -m runtime.server`.
+
+### Re-capturing the media
+
+The screenshots and the tour video are not hand-made. To refresh them after a platform
+change, run the platform locally (`pip install -r requirements.txt`, `cd web && npm run
+build`, `python3 -m runtime.server`) and drive it with Playwright, setting
+`localStorage['govhelm.principal']` to the role that holds scope for each screen —
+otherwise the screens render as access denials, which is the product working correctly
+but a poor advertisement. Screenshots are WebP at 1440px (456 KB for 17); the video is
+H.264 MP4, 56 seconds, 5.5 MB, with a WebP poster.
 
 ## Maturity markers
 
