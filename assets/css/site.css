@@ -689,3 +689,6 @@ figcaption { font-size: .85rem; color: var(--ink-3); margin-top: 12px; text-alig
   .pager .next:only-child { grid-column: 1; }
   .actions .btn { width: 100%; }
 }
+
+/* Feature areas: what runs, and what does not yet */
+.feat-list { padding-left: 18px; display: grid; gap: 4px; }
