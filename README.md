@@ -28,7 +28,7 @@ to this branch and the root directory).
 index.html              Home
 about.html              About the project
 features.html           What the platform does
-modules.html            The 26 modules and their status
+modules.html            The 37 modules and their status
 architecture.html       Two systems, the runtime, today against the target
 integrations.html       Event envelope, boundary catalogue, Bridge migration
 security.html           What is enforced today, specified, and missing
@@ -37,7 +37,7 @@ roadmap.html            Module status from the platform, and versioning
 docs.html               Map of the platform repository documentation
 api.html                The REST API the reference runtime serves
 deployment.html         Running it: one image, and the distance to production
-tour.html               Product tour: click-through video and 17 screenshots
+tour.html               Product tour: click-through video and 19 screenshots
 comparison.html         How GovHelm Housing compares, with maturity markers
 case-studies.html       Worked example: one damp and mould case end to end
 faq.html                Licensing, cost, technical fit, risk
